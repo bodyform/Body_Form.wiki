@@ -1,0 +1,14 @@
+* Available Services
+
+*** Main URL: 
+|Environment|URL|
+|-----------+---|
+|Development|http://localhost:8088|
+|Production||
+
+*** Activity Service
+***** End-point
+
+***** Json Input Example
+
+***** Json Input Example
