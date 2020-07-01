@@ -1,7 +1,7 @@
-# Run Backend App
+### Run Backend App
 `mvn spring-boot:run`
 
-# Run Backend Tests
+### Run Backend Tests
 ##### Run all the unit test classes. 
 `mvn test`
 ##### Run a single test class. 
