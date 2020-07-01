@@ -1,3 +1,6 @@
+### Build the project
+`mvn package`
+
 ### Run Backend App
 `mvn spring-boot:run`
 
