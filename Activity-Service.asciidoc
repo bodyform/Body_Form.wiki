@@ -8,6 +8,29 @@
 ##### End-point
 `/activities/list/`
 
+##### Json Output Example 1
+[source,json]
+----
+{
+    "id": 165,
+    "name": "Dança de Salão",
+    "description": "Aulas de dança de salão"
+}
+----
+
++++++++++
+========================================================================
++++++++++
+
+##### Description
+`Add new activity`
+
+##### Method
+`POST`
+
+##### End-point
+`/activities/save/`
+
 ##### Json Input Example 1
 [source,json]
 ----
@@ -24,8 +47,8 @@
 [source,json]
 ----
 {
-    "id": 165,
-    "name": "Dança de Salão",
-    "description": "Aulas de dança de salão"
+   "id": 165,
+   "name": "Dança de Salão",
+   "description": "Aulas de dança de salão"
 }
 ----
