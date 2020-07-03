@@ -1,5 +1,3 @@
-* Services
-
 *** Main URL: 
 |Environment|URL|
 |-----------+---|
