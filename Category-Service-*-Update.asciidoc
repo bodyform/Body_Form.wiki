@@ -1,0 +1,27 @@
+##### Description
+`Update an existing category`
+
+##### Method
+`PUT`
+
+##### End-point
+`/categories/update/{id}`
+
+##### Json Input Example 1
+[source,json]
+----
+{
+   "name" : "Yóga",
+   "description" : "Aulas de yóga"
+}
+----
+
+##### Json Output Example 1
+[source,json]
+----
+{
+   "id": 626,
+   "name" : "Yóga",
+   "description" : "Aulas de yóga"
+}
+----
