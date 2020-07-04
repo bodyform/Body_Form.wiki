@@ -1,11 +1,11 @@
 ##### Description
-`Add new activity`
+`Update existing activity`
 
 ##### Method
 `POST`
 
 ##### End-point
-`/activities/save/`
+`/activities/update/{id}`
 
 ##### Json Input Example 1
 [source,json]
