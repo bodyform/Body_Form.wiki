@@ -1,0 +1,14 @@
+##### Description
+`Remove an existing category`
+
+##### Method
+`DELETE`
+
+##### End-point
+`/categories/delete/{id}`
+
+##### Json Output Example 1
+[source,json]
+----
+1
+----
