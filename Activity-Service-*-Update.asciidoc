@@ -2,7 +2,7 @@
 `Update existing activity`
 
 ##### Method
-`POST`
+`PUT`
 
 ##### End-point
 `/activities/update/{id}`
@@ -11,10 +11,10 @@
 [source,json]
 ----
 {
-   "name" : "Dança de Salão",
-   "description" : "Aulas de dança de salão",
+   "name" : "Judô",
+   "description" : "Aulas de judô",
    "category" : {
-      "id": "164"
+      "id": "76"
    }
 }
 ----
@@ -23,8 +23,8 @@
 [source,json]
 ----
 {
-   "id": 165,
-   "name": "Dança de Salão",
-   "description": "Aulas de dança de salão"
+    "id": 165,
+    "name": "Judô",
+    "description": "Aulas de judô"
 }
 ----
