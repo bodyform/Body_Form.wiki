@@ -1,0 +1,33 @@
+##### Description
+`List available categories`
+
+##### Method
+`GET`
+
+##### End-point
+`/categories/list/`
+
+##### Json Output Example 1
+[source,json]
+----
+[
+    {
+        "id": 164,
+        "name": "Dança",
+        "description": "Aulas de dança",
+        "activities": [
+            {
+                "id": 166,
+                "name": "Street Dance",
+                "description": "Aulas de street dance"
+            }
+        ]
+    },
+    {
+        "id": 76,
+        "name": "Arte Marcial",
+        "description": "Aulas de Arte Marcial",
+        "activities": []
+    }
+]
+----
