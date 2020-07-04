@@ -11,5 +11,11 @@
      * [[https://github.com/bodyform/Body_Form/wiki/Activity-Service-*-Save][Save]]
      * [[https://github.com/bodyform/Body_Form/wiki/Activity-Service-*-Update][Update]]
      * [[https://github.com/bodyform/Body_Form/wiki/Activity-Service-*-Delete][Delete]]
+2. Category
+     * [[https://github.com/bodyform/Body_Form/wiki/Category-Service-*-List][List]]
+     * [[https://github.com/bodyform/Body_Form/wiki/Category-Service-*-FindById][FindById]]
+     * [[https://github.com/bodyform/Body_Form/wiki/Category-Service-*-Save][Save]]
+     * [[https://github.com/bodyform/Body_Form/wiki/Category-Service-*-Update][Update]]
+     * [[https://github.com/bodyform/Body_Form/wiki/Category-Service-*-Delete][Delete]]
 
   
