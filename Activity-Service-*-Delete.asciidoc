@@ -1,0 +1,14 @@
+##### Description
+`Remove an existing activity`
+
+##### Method
+`DELETE`
+
+##### End-point
+`/activities/delete/{id}`
+
+##### Json Output Example 1
+[source,json]
+----
+1
+----
