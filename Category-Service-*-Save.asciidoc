@@ -1,0 +1,28 @@
+##### Description
+`Add new category`
+
+##### Method
+`POST`
+
+##### End-point
+`/categories/save/`
+
+##### Json Input Example 1
+[source,json]
+----
+{
+   "name" : "Surf",
+   "description" : "Aulas de surf"
+}
+----
+
+##### Json Output Example 1
+[source,json]
+----
+{
+    "id": 626,
+    "name": "Surf",
+    "description": "Aulas de surf",
+    "activities": null
+}
+----
