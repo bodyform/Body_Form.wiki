@@ -9,5 +9,6 @@
      * [[https://github.com/bodyform/Body_Form/wiki/Activity-Service-*-List][List]]
      * [[https://github.com/bodyform/Body_Form/wiki/Activity-Service-*-FindById][FindById]]
      * [[https://github.com/bodyform/Body_Form/wiki/Activity-Service-*-Save][Save]]
+     * [[https://github.com/bodyform/Body_Form/wiki/Activity-Service-*-Update][Update]]
 
   
