@@ -10,9 +10,16 @@
 ##### Json Output Example 1
 [source,json]
 ----
-{
-    "id": 165,
-    "name": "Dança de Salão",
-    "description": "Aulas de dança de salão"
-}
+[
+    {
+        "id": 165,
+        "name": "Dança de Salão",
+        "description": "Aulas de dança de salão"
+    },
+    {
+        "id": 166,
+        "name": "Street Dance",
+        "description": "Aulas de street dance"
+    }
+]
 ----
